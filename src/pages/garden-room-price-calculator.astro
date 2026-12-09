@@ -258,20 +258,16 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
           <div class="step-header">
             <div class="step-badge">7 / 10</div>
             <h2 class="step-title">What doors would you like?</h2>
-            <p class="step-sub">Choose one door type. All aluminium doors are thermally broken. Crittall-style frames available for a distinctive look.</p>
+            <p class="step-sub">Choose one door type. All aluminium doors are thermally broken with slimline frames.</p>
           </div>
           <div class="opt-list" id="door-group">
             {[
-              { id:'upvc_sliding',   label:'uPVC Sliding Door',          desc:'1.6–2m wide',  img:IMG.door1,  price:1400 },
-              { id:'alu_french',     label:'Aluminium French Doors',     desc:'1.8m wide',    img:IMG.door2,  price:1900 },
-              { id:'alu_sliding_2m', label:'Aluminium Sliding Door',     desc:'2m wide',      img:IMG.door3,  price:2300 },
-              { id:'alu_sliding_26', label:'Aluminium Sliding Door',     desc:'2.6m wide',    img:IMG.door4,  price:2600 },
-              { id:'alu_bifold_36',  label:'Aluminium Bifold Doors',     desc:'Up to 3.6m',   img:IMG.door5,  price:2300 },
-              { id:'alu_crittal_3m', label:'Aluminium Crittall Bifolds', desc:'3m wide',      img:IMG.door6,  price:3225 },
-              { id:'alu_bifold_4m',  label:'Aluminium Bifold Doors',     desc:'4m wide',      img:IMG.door7,  price:4000 },
-              { id:'alu_crittal_4m', label:'Aluminium Crittall Bifolds', desc:'4m wide',      img:IMG.door8,  price:5175 },
-              { id:'alu_bifold_5m',  label:'Aluminium Bifold Doors',     desc:'5m wide',      img:IMG.door9,  price:4660 },
-              { id:'alu_crittal_5m', label:'Aluminium Crittall Bifolds', desc:'5m wide',      img:IMG.door10, price:6085 },
+              { id:'alu_french',    label:'Aluminium French Doors',   desc:'1.5–2m wide',  img:IMG.door2,  price:2052 },
+              { id:'sliding_2p_sm', label:'2-Panel Sliding',          desc:'1.8–2.6m wide', img:IMG.door3,  price:2448 },
+              { id:'sliding_2p_lg', label:'2-Panel Sliding',          desc:'2.7–3m wide',   img:IMG.door4,  price:3852 },
+              { id:'sliding_4p',    label:'4-Panel Sliding',          desc:'3.6–4m wide',   img:IMG.door7,  price:4200 },
+              { id:'bifold_3p',     label:'3-Panel Bifold Doors',     desc:'2.4–3.6m wide', img:IMG.door5,  price:2802 },
+              { id:'bifold_5p',     label:'5-Panel Bifold Doors',     desc:'4.4–5m wide',   img:IMG.door9,  price:4350 },
             ].map((d,i) => (
               <label class={`opt-row ${i===0?'selected':''}`} data-img={d.img}>
                 <input type="radio" name="door" value={d.id} data-price={d.price} data-img={d.img} checked={i===0} class="sr-only" />
@@ -298,12 +294,15 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
               <label class="form-label" style="margin-bottom:8px;">Window {slot + 1}</label>
               <div class="win-opts" id={`win-group-${slot}`}>
                 {[
-                  { id:'none',        label:'No Window',          img:'',        price:0    },
-                  { id:'slot',        label:'Slot (1m × 50cm)',   img:IMG.win1,  price:600  },
-                  { id:'square',      label:'Square (1m × 1m)',   img:IMG.win2,  price:750  },
-                  { id:'double',      label:'Double (1.4m × 1m)', img:IMG.win3,  price:900  },
-                  { id:'full_height', label:'Full Height Fixed',  img:IMG.win5,  price:860  },
-                  { id:'bifold_win',  label:'Bifold (2m × 1m)',   img:IMG.win4,  price:1900 },
+                  { id:'none',            label:'No Window',                   img:'',       price:0    },
+                  { id:'slot_sm',         label:'Slot (1m × 0.5m)',            img:IMG.win1, price:678  },
+                  { id:'slot_lg',         label:'Slot (1.7m × 0.5m)',          img:IMG.win1, price:798  },
+                  { id:'desk',            label:'Desk (1m × 0.9m)',            img:IMG.win2, price:756  },
+                  { id:'double',          label:'Double (1.2m × 0.9m)',        img:IMG.win3, price:912  },
+                  { id:'tall_sm',         label:'Tall (0.5m × 1m)',            img:IMG.win2, price:678  },
+                  { id:'tall_lg',         label:'Tall (0.6m × 1.6m)',          img:IMG.win5, price:990  },
+                  { id:'full_height',     label:'Full-height fixed (1m × 2.1m)',img:IMG.win5,price:990  },
+                  { id:'full_height_top', label:'Full-height top opening (1m × 2.1m)',img:IMG.win5,price:1302},
                 ].map((w,i) => (
                   <label class={`opt-row win-row ${i===0?'selected':''}`}
                          data-img={w.img} data-slot={slot}>
@@ -624,8 +623,8 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
   const BASE=7450, SQM=825;
   const ROOF_R: Record<string,number>={flat:0,dual_pitched:200,dual_extended:275,single_ext:100};
   const CLAD_R: Record<string,number>={thermo_ayous:245,cedar:266,charred_spruce:280,hardie:255,millboard:448,thermo_ash:395};
-  const DOOR_P: Record<string,number>={upvc_sliding:1400,alu_french:1900,alu_sliding_2m:2300,alu_sliding_26:2600,alu_bifold_36:2300,alu_crittal_3m:3225,alu_bifold_4m:4000,alu_crittal_4m:5175,alu_bifold_5m:4660,alu_crittal_5m:6085};
-  const WIN_P: Record<string,number>={none:0,slot:600,square:750,double:900,bifold_win:1900,full_height:860};
+  const DOOR_P: Record<string,number>={alu_french:2052,sliding_2p_sm:2448,sliding_2p_lg:3852,sliding_4p:4200,bifold_3p:2802,bifold_5p:4350};
+  const WIN_P: Record<string,number>={none:0,slot_sm:678,slot_lg:798,desk:756,double:912,tall_sm:678,tall_lg:990,full_height:990,full_height_top:1302};
   const ELEC_P: Record<string,number>={ext_lights:240,canopy_lights:280,smart_switch:75,cat6:550,smart_socket:145};
   const CLIMATE_P: Record<string,number>={none:0,ac_2_5kw:2190,ac_3_5kw:2580,ac_5kw:3070,wall_heater:330};
 
@@ -634,7 +633,7 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
     roofType:'flat', claddingMaterial:'thermo_ayous', claddingWalls:1,
     canopy:false, side_canopy:false, storage:false, glass_corner:false, skylight:false,
     hasDecking:false, deckW:3.0, deckD:2.0,
-    door:'upvc_sliding',
+    door:'alu_french',
     wins:['none','none','none'] as string[],
     electricals:[] as string[],
     climate:'none',
