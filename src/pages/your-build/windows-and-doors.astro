@@ -7,22 +7,21 @@ const doors = [
   { name: 'Aluminium Crittall Bifolds', desc: 'Slim steel-look Crittall-style frames with a distinctive industrial aesthetic. Available in 3m, 4m and 5m widths. A bold design statement for contemporary builds.', best: 'Contemporary builds, design-led projects, bold statements', img: '/images/GR%205m%20crittal%20bifolds.webp' },
   { name: 'Aluminium Sliding Doors', desc: 'Slim aluminium frames with large glass panes that slide behind each other. A clean, contemporary alternative to bifolds with a slightly smaller opening.', best: 'Modern aesthetics, spaces where bifold stacking isn\'t practical', img: '/images/4m%20sliding%20doors%20internal%20view.webp' },
   { name: 'Aluminium French Doors', desc: 'Twin inward or outward-opening doors in aluminium with A-rated double glazing. A refined, traditional look with contemporary performance.', best: 'Garden offices, smaller openings, classic aesthetic', img: '/images/GR%20hardie%20plank%20french%20doors.webp' },
-  { name: 'UPVC Sliding Doors', desc: 'Low-profile sliding patio doors in UPVC. Good for medium-sized openings where a sliding action is preferred.', best: 'Garden Pods and offices, moderate budgets', img: '/images/upvc%20sliding%20doors.webp' },
 ];
 
 const windows = [
   { name: 'Slot Window', desc: 'A narrow horizontal window running along one wall — brings in side light without taking up wall space or compromising privacy.' },
-  { name: 'Casement Window', desc: 'Single or double casement windows in aluminium or UPVC. Open outward for ventilation. Can be positioned anywhere on the build.' },
+  { name: 'Casement Window', desc: 'Single or double aluminium casement windows that open outward for ventilation. Can be positioned anywhere on the build.' },
   { name: 'Fixed Glazed Panel', desc: 'Non-opening glazed panel for light without ventilation. Popular on side walls where privacy is less of a concern.' },
   { name: 'Roof Lantern / Rooflight', desc: 'Overhead glazing for dramatic natural light from above. Popular on flat-roof builds where a rear window isn\'t possible.' },
 ];
 ---
 <InfoLayout
   title="Windows & Doors | Garden Room Glazing Options | The Green Rooms"
-  description="Everything about garden room doors and windows — bifolds, sliding, French doors, UPVC and aluminium options. What's standard, what's available, and how to choose."
+  description="Everything about garden room doors and windows — bifolds, sliding, French doors, all in aluminium. Why we only specify aluminium, and why uPVC has no place in a premium garden room."
   canonical="/your-build/windows-and-doors"
   pageTitle="Garden Room Windows & Doors"
-  pageSubtitle="Doors and glazing make the biggest visible difference to your garden room. Here's what we offer and how to choose."
+  pageSubtitle="Every door and window we fit is aluminium. Here's what that means in practice, and what we offer."
   heroImg="/images/HERO%20GR%204m%20bifolds.webp"
   heroAlt="4m crittal bifold doors on a garden room, Surrey"
   breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Your Build', href: '/your-build' }, { label: 'Windows & Doors' }]}
@@ -49,6 +48,53 @@ const windows = [
             </div>
           </div>
         ))}
+      </div>
+
+      <!-- Aluminium vs uPVC comparison -->
+      <div style="background:#f8faf7; border-radius:20px; padding:36px 32px; margin-bottom:56px; border:1px solid #dde8db;">
+        <div style="margin-bottom:24px;">
+          <div style="display:inline-block; background:#2d3841; color:#fff; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; padding:4px 14px; border-radius:50px; margin-bottom:14px;">Why we only use aluminium</div>
+          <h2 style="font-size:1.2rem; font-weight:700; color:#2d3841; margin:0 0 10px;">We don't offer uPVC. Here's why.</h2>
+          <p style="font-size:14px; color:#555; line-height:1.8; margin:0;">uPVC is cheaper to buy, which is why it's everywhere. But in a garden room — a structure that gets full sun in summer, cold nights in winter, and needs to perform well every day — the compromises show quickly. Bulky profiles, doors that expand in the heat and stick shut, latches that stop closing cleanly, frames that need adjusting every year or two. For a building you're spending serious money on, that's not acceptable.</p>
+        </div>
+        <div style="overflow-x:auto;">
+          <table style="width:100%; border-collapse:collapse; font-size:13.5px;">
+            <thead>
+              <tr>
+                <th style="text-align:left; padding:12px 16px; font-weight:700; color:#2d3841; border-bottom:2px solid #dde8db; min-width:160px;"></th>
+                <th style="text-align:center; padding:12px 16px; font-weight:700; color:#34a02e; border-bottom:2px solid #dde8db; background:#f0faf0; border-radius:8px 8px 0 0;">Aluminium</th>
+                <th style="text-align:center; padding:12px 16px; font-weight:700; color:#888; border-bottom:2px solid #dde8db;">uPVC</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { label: 'Frame profile', ali: 'Slim — 45–70mm', upvc: 'Bulky — 70–100mm' },
+                { label: 'Closing action', ali: 'Positive, secure latch every time', upvc: 'Can feel soft; seals compress unevenly' },
+                { label: 'Thermal expansion', ali: 'Negligible', upvc: 'Significant — warps in summer, stiffens in winter' },
+                { label: 'Needs adjustment over time', ali: 'Rarely', upvc: 'Yes — hinges, seals and locks drift' },
+                { label: 'Colour options', ali: 'Any RAL, powder-coated for life', upvc: 'Limited range; fades and yellows with UV' },
+                { label: 'Lifespan', ali: '40–50+ years', upvc: '20–30 years typical' },
+                { label: 'Look and feel', ali: 'Premium, architectural', upvc: 'Standard, residential' },
+              ].map((row, i) => (
+                <tr style={`background:${i % 2 === 0 ? '#fff' : 'transparent'};`}>
+                  <td style="padding:12px 16px; font-weight:600; color:#2d3841; border-bottom:1px solid #ebeced;">{row.label}</td>
+                  <td style="padding:12px 16px; text-align:center; color:#2d7a28; font-weight:600; border-bottom:1px solid #ebeced; background:#f0faf0;">
+                    <span style="display:inline-flex; align-items:center; gap:6px;">
+                      <svg width="14" height="14" fill="#34a02e" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                      {row.ali}
+                    </span>
+                  </td>
+                  <td style="padding:12px 16px; text-align:center; color:#999; border-bottom:1px solid #ebeced;">
+                    <span style="display:inline-flex; align-items:center; gap:6px;">
+                      <svg width="12" height="12" fill="#bbb" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+                      {row.upvc}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <h2 style="font-size:1.3rem; font-weight:700; color:#2d3841; margin:0 0 12px;">Window Options</h2>
