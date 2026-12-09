@@ -6,10 +6,10 @@ const products = [
     name: 'Garden Pod',
     price: 'From £12,750',
     priceNote: 'inc VAT',
-    desc: 'Our most compact and affordable structure. Ideal for a solo home office, hobby room or retreat. UPVC doors, metal and premium cladding, SIPs insulation.',
+    desc: 'Our most compact and affordable structure. Ideal for a solo home office, hobby room or retreat. Aluminium sliding doors, metal and premium cladding, SIPs insulation.',
     href: '/garden-rooms/garden-pods',
     img: '/images/Classic%20GP%20larch%20front%20on.webp',
-    features: ['Ground screw foundations', 'SIPs construction', 'UPVC French or sliding doors', 'Full electrical installation', 'Plastered interior', 'Fitted flooring'],
+    features: ['Ground screw foundations', 'SIPs construction', 'Aluminium sliding doors', 'Full electrical installation', 'Plastered interior', 'Fitted flooring'],
   },
   {
     name: 'Garden Office',
@@ -18,7 +18,7 @@ const products = [
     desc: 'Designed specifically for productive home working. Includes Cat 6a internet cable, dedicated sockets, and year-round climate comfort.',
     href: '/garden-rooms/garden-offices',
     img: '/images/GP%20office%20internal.webp',
-    features: ['Everything in Garden Pod', 'Cat 6a internet cable', 'Aluminium doors upgrade', 'Canopy with LED lighting', 'Window positioned for screen work', 'Electrical sign-off certificate'],
+    features: ['Everything in Garden Pod', 'Cat 6a internet cable', 'Aluminium bifold door option', 'Canopy with LED lighting', 'Window positioned for screen work', 'Electrical sign-off certificate'],
     highlight: true,
   },
   {
@@ -194,7 +194,7 @@ const included = [
           <h3 style="font-size:1.15rem; font-weight:700; color:#2d3841; margin:0 0 4px;">Garden Pod</h3>
           <p style="font-size:1.25rem; font-weight:700; color:#34a02e; margin:0 0 20px;">From £12,750 <span style="font-size:12px; font-weight:400; color:#888;">inc VAT</span></p>
           <div style="display:flex; flex-direction:column; gap:8px; margin-bottom:20px; flex:1;">
-            {['Solo home office or retreat', 'UPVC doors as standard', 'SIPs insulation throughout', 'Full electrical installation', 'Fitted flooring & plastered walls', 'Budget-conscious starting point'].map(item => (
+            {['Solo home office or retreat', 'Aluminium sliding doors', 'SIPs insulation throughout', 'Full electrical installation', 'Fitted flooring & plastered walls', 'Budget-conscious starting point'].map(item => (
               <div style="display:flex; gap:8px; align-items:flex-start;">
                 <svg width="14" height="14" fill="#34a02e" viewBox="0 0 24 24" style="flex-shrink:0; margin-top:2px;"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
                 <span style="font-size:13px; color:#555; line-height:1.45;">{item}</span>
