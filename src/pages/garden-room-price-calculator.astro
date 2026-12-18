@@ -526,7 +526,9 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
   .opt-row.selected { border-color:#34a02e !important; background:#f0faf0 !important; }
 
   /* Thumbnail in row */
-  .opt-thumb { width:64px; height:64px; border-radius:8px; object-fit:contain; flex-shrink:0; border:1px solid #ebeced; background:#f8f8f8; }
+  .opt-thumb { width:64px; height:64px; border-radius:8px; object-fit:contain; flex-shrink:0; border:1px solid #ebeced; background:#f8f8f8; transition:transform .2s ease; will-change:transform; }
+  @media (hover:hover) { .opt-row:hover .opt-thumb { transform:scale(1.65); box-shadow:0 4px 12px rgba(0,0,0,.18); z-index:10; position:relative; } }
+  @media (max-width:640px) { .opt-thumb { width:72px; height:72px; } }
   .opt-thumb-blank { width:64px; height:64px; border-radius:8px; flex-shrink:0; border:1px solid #ebeced; background:#f5f5f5; display:flex; align-items:center; justify-content:center; font-size:18px; color:#ccc; }
 
   .opt-text { flex:1; min-width:0; }
@@ -563,6 +565,7 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
   .win-opts { display:flex; flex-direction:column; gap:6px; }
   .win-row { padding:8px 12px; }
   .win-row .opt-thumb { width:64px; height:64px; }
+  @media (max-width:640px) { .win-row .opt-thumb { width:72px; height:72px; } }
 
   /* Sliders / inputs */
   .area-strip { background:#e7f1e3; border-radius:10px; padding:12px 16px; display:flex; justify-content:space-between; align-items:center; margin-top:4px; font-size:13px; color:#444; }
