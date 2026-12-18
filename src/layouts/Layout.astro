@@ -111,7 +111,9 @@ const breadcrumbSchema = breadcrumbItems && breadcrumbItems.length > 1 ? {
   }))
 } : null;
 
-const canonicalUrl = canonical ? `${siteUrl}${canonical}` : `${siteUrl}${Astro.url.pathname}`;
+const rawCanonical = canonical ?? Astro.url.pathname;
+const normalizedCanonical = rawCanonical === '/' ? rawCanonical : (rawCanonical.endsWith('/') ? rawCanonical : rawCanonical + '/');
+const canonicalUrl = `${siteUrl}${normalizedCanonical}`;
 ---
 <!DOCTYPE html>
 <html lang="en">

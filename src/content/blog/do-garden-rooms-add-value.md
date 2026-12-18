@@ -21,7 +21,7 @@ The biggest factor is whether the garden room feels like a genuine extension of 
 
 A garden room adds the most value when it solves a real need. Over the last few years, one of the clearest examples has been home working. A separate garden office offers something many buyers now actively look for - distance from the kitchen table, privacy for calls and a clear boundary between work and home life.
 
-That same principle applies beyond work. Families may see a playroom or teen den. Fitness-focused buyers may picture a home gym. Keen hosts may love the idea of a garden bar or entertainment room. A [golf simulator room](https://www.thegreenrooms.com/our-work/golf-simulator-garden-room) will not appeal to everyone, of course, but to the right buyer it can be a genuine point of difference. The broader and more flexible the use, the stronger the appeal tends to be.
+That same principle applies beyond work. Families may see a playroom or teen den. Fitness-focused buyers may picture a home gym. Keen hosts may love the idea of a garden bar or entertainment room. A [golf simulator room](https://www.thegreenrooms.com/our-work/golf-simulator-woking) will not appeal to everyone, of course, but to the right buyer it can be a genuine point of difference. The broader and more flexible the use, the stronger the appeal tends to be.
 
 Construction quality also matters more than many homeowners expect. A garden room built with proper insulation, solid structure, efficient glazing and climate control feels like usable living space. One that is draughty in winter and sweltering in July feels temporary. Buyers can tell the difference quickly, even if they do not use the technical language for it.
 

@@ -19,7 +19,7 @@ That difference sounds technical, but the practical effect is simple. With SIPs,
 
 ## Why the structure matters in a garden room
 
-A house extension and a garden room are not identical projects. A standalone building in the garden is exposed on all sides, often with plenty of glazing, and expected to heat up quickly and stay comfortable with less thermal support from the main house. If you are using the space as a home office, music room or [golf simulator](https://thegreenrooms.com/our-work/golf-simulator-garden-room/), performance quickly becomes part of daily life.
+A house extension and a garden room are not identical projects. A standalone building in the garden is exposed on all sides, often with plenty of glazing, and expected to heat up quickly and stay comfortable with less thermal support from the main house. If you are using the space as a home office, music room or [golf simulator](https://thegreenrooms.com/our-work/golf-simulator-woking/), performance quickly becomes part of daily life.
 
 This is why the cheapest way to build is not always the best value. A room that looks polished on day one but struggles with heat loss, cold spots or temperature swings can become irritating very quickly. Nobody invests in a premium garden room just to spend half the year wearing a coat indoors.
 

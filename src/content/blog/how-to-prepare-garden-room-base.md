@@ -11,7 +11,7 @@ A premium garden room is not a fancy shed dropped onto a hopeful patch of lawn. 
 
 ## Why the base matters more than most people expect
 
-The base does two jobs at once. It supports the weight of the structure and it protects the room from moisture and movement over time. That matters whether you are planning a compact [garden office](https://thegreenrooms.com/our-work/bespoke-garden-office-in-east-molesey/) or a larger entertainment room with storage, glazing and year-round climate control.
+The base does two jobs at once. It supports the weight of the structure and it protects the room from moisture and movement over time. That matters whether you are planning a compact [garden office](https://thegreenrooms.com/our-work/garden-office-east-molesey-max/) or a larger entertainment room with storage, glazing and year-round climate control.
 
 A well-prepared base helps the building stay level, keeps rainwater moving away from the structure and gives installers a clean, accurate platform to work from. A poor one can lead to small issues that become expensive annoyances later. Doors can stick, floors can feel uneven and water can collect where it should not. None of that fits the idea of escaping to the garden in style.
 

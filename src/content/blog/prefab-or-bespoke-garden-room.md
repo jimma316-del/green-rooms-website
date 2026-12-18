@@ -33,7 +33,7 @@ A bespoke garden room comes into its own when standard sizes and standard thinki
 
 The biggest advantage is not simply that you can choose more things. It is that the whole building can be designed to perform better for your life. Proportions can be adjusted so the room feels calm rather than cramped. Glazing can be placed for privacy, daylight and views. Finishes can be selected to complement your home instead of competing with it.
 
-This matters even more with premium uses. A garden office needs proper insulation, reliable climate control and enough acoustic separation to make work feel separate from home. A [golf simulator room](https://thegreenrooms.com/our-work/golf-simulator-garden-room/) has technical requirements around height, depth and equipment clearance. An entertainment room needs atmosphere as much as floor area. In each case, a generic box may get close, but close is not always enough.
+This matters even more with premium uses. A garden office needs proper insulation, reliable climate control and enough acoustic separation to make work feel separate from home. A [golf simulator room](https://thegreenrooms.com/our-work/golf-simulator-woking/) has technical requirements around height, depth and equipment clearance. An entertainment room needs atmosphere as much as floor area. In each case, a generic box may get close, but close is not always enough.
 
 ## Cost - upfront price versus long-term value
 

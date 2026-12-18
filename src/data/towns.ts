@@ -14,7 +14,7 @@ export const towns = [
     aonbNote: '',
     showroomNote: "Our Lyne showroom is under 10 minutes from Weybridge — you're welcome to visit and see cladding samples and construction methods before committing to anything.",
     portfolioLinks: [
-      { label: 'L-Shaped Garden Office', href: '/our-work/l-shaped-garden-office' },
+      { label: 'Bespoke Garden Room — Weybridge', href: '/our-work/bespoke-garden-room-weybridge-fliss' },
     ],
     localFaqs: [
       {
@@ -42,7 +42,7 @@ export const towns = [
     aonbNote: '',
     showroomNote: '',
     portfolioLinks: [
-      { label: 'Garden Room with Decking & Storage', href: '/our-work/garden-room-with-decking-lean-to-shed' },
+      { label: 'Garden Room, Storage & Shelter', href: '/our-work/garden-entertainment-room-godalming' },
     ],
     localFaqs: [
       {
@@ -70,7 +70,7 @@ export const towns = [
     aonbNote: "The Surrey Hills AONB runs close to Guildford's southern boundary and covers parts of the GU5 postcode (Bramley, Shalford, Cranleigh). If your property is within or adjacent to AONB land, Guildford Borough Council encourages sympathetic materials — natural timber cladding rather than metal. Our standard range includes Western Red Cedar, Charred Spruce and Thermo Ayous, all of which satisfy AONB design guidance.",
     showroomNote: '',
     portfolioLinks: [
-      { label: 'Garden Music Studio', href: '/our-work/music-studio' },
+      { label: 'Garden Room, Storage & Shelter', href: '/our-work/garden-entertainment-room-godalming' },
     ],
     localFaqs: [
       {
@@ -99,7 +99,7 @@ export const towns = [
     showroomNote: '',
     portfolioLinks: [
       { label: 'Garden Gym with Hidden Storage', href: '/our-work/garden-gym-with-hidden-storage' },
-      { label: 'L-Shaped Garden Office', href: '/our-work/l-shaped-garden-office' },
+      { label: 'Garden Office — East Molesey', href: '/our-work/garden-office-east-molesey-max' },
     ],
     localFaqs: [
       {
@@ -127,7 +127,7 @@ export const towns = [
     aonbNote: "Cobham borders the Green Belt on several sides. Most residential plots still fall under Permitted Development for outbuildings — the Green Belt doesn't restrict what you build within your own garden curtilage as long as standard height and footprint rules are observed. We confirm at the site visit.",
     showroomNote: '',
     portfolioLinks: [
-      { label: 'Golf Simulator Garden Room', href: '/our-work/golf-simulator-garden-room' },
+      { label: 'Golf Simulator Studio — Woking', href: '/our-work/golf-simulator-woking' },
     ],
     localFaqs: [
       {
@@ -155,8 +155,8 @@ export const towns = [
     aonbNote: '',
     showroomNote: '',
     portfolioLinks: [
-      { label: 'L-Shaped Garden Office', href: '/our-work/l-shaped-garden-office' },
-      { label: 'Golf Simulator Garden Room', href: '/our-work/golf-simulator-garden-room' },
+      { label: 'Garden Office — East Molesey', href: '/our-work/garden-office-east-molesey-max' },
+      { label: 'Golf Simulator Studio — Woking', href: '/our-work/golf-simulator-woking' },
     ],
     localFaqs: [
       {
@@ -184,7 +184,7 @@ export const towns = [
     aonbNote: "Properties in the KT22 area south of Leatherhead — particularly around Mickleham, Norbury Park and the Box Hill fringe — may be within or adjacent to the Surrey Hills AONB. Mole Valley District Council encourages sympathetic materials in these locations. We'll confirm at the site visit and advise on appropriate cladding if needed.",
     showroomNote: "Our Lyne showroom is approximately 20 minutes from Leatherhead via the A244 — you're welcome to visit and see materials before committing.",
     portfolioLinks: [
-      { label: 'Oak Garden Room', href: '/our-work/oak-garden-room' },
+      { label: 'Bespoke Garden Room — Weybridge', href: '/our-work/bespoke-garden-room-weybridge-fliss' },
     ],
     localFaqs: [
       {
@@ -212,7 +212,7 @@ export const towns = [
     aonbNote: "Parts of the Epsom area — particularly towards the Downs — are within the Metropolitan Green Belt. Outbuildings remain permitted under Permitted Development within the Green Belt, subject to the standard rules. We confirm at the site visit.",
     showroomNote: '',
     portfolioLinks: [
-      { label: 'Garden Room with Decking & Storage', href: '/our-work/garden-room-with-decking-lean-to-shed' },
+      { label: 'Garden Room, Storage & Shelter', href: '/our-work/garden-entertainment-room-godalming' },
     ],
     localFaqs: [
       {
@@ -240,7 +240,7 @@ export const towns = [
     aonbNote: '',
     showroomNote: "Our Lyne showroom is approximately 15 minutes from Walton town centre — you're welcome to visit before booking your site visit.",
     portfolioLinks: [
-      { label: 'Bespoke Garden Office — East Molesey', href: '/our-work/bespoke-garden-office-in-east-molesey' },
+      { label: 'Bespoke Garden Office — East Molesey', href: '/our-work/garden-office-east-molesey-max' },
     ],
     localFaqs: [
       {
@@ -268,7 +268,7 @@ export const towns = [
     aonbNote: '',
     showroomNote: "Our Lyne showroom is under 10 minutes from Staines — closer than any other Surrey town we serve. You're welcome to visit and see materials and examples before booking your site visit.",
     portfolioLinks: [
-      { label: 'Garden Room with Decking & Storage', href: '/our-work/garden-room-with-decking-lean-to-shed' },
+      { label: 'Garden Room, Storage & Shelter', href: '/our-work/garden-entertainment-room-godalming' },
     ],
     localFaqs: [
       {
@@ -348,7 +348,7 @@ export const towns = [
     aonbNote: "The North Downs AONB runs close to Reigate Hill. Properties on the Reigate Hill fringe and above the escarpment may be within or adjacent to AONB land. Reigate and Banstead Borough Council may encourage sympathetic materials in these locations. We confirm at the site visit.",
     showroomNote: '',
     portfolioLinks: [
-      { label: 'Oak Garden Room', href: '/our-work/oak-garden-room' },
+      { label: 'Bespoke Garden Room — Weybridge', href: '/our-work/bespoke-garden-room-weybridge-fliss' },
     ],
     localFaqs: [
       {
@@ -376,8 +376,8 @@ export const towns = [
     aonbNote: "Dorking is within the Surrey Hills AONB. Permitted Development still applies — most garden rooms don't need planning permission — but Mole Valley District Council encourages materials that are sympathetic to the AONB landscape. We recommend Western Red Cedar, Charred Spruce or Thermo Ayous for Dorking builds: natural, low-maintenance options that satisfy AONB guidance and age beautifully in a rural setting.",
     showroomNote: '',
     portfolioLinks: [
-      { label: 'Garden Music Studio', href: '/our-work/music-studio' },
-      { label: 'Oak Garden Room', href: '/our-work/oak-garden-room' },
+      { label: 'Garden Room, Storage & Shelter', href: '/our-work/garden-entertainment-room-godalming' },
+      { label: 'Bespoke Garden Room — Weybridge', href: '/our-work/bespoke-garden-room-weybridge-fliss' },
     ],
     localFaqs: [
       {
@@ -405,7 +405,7 @@ export const towns = [
     aonbNote: "Properties in the GU10 postcode (Frensham, Hindhead, Churt) that fall within the South Downs National Park boundary are subject to the South Downs National Park Authority's planning rules — which are more restrictive than standard Surrey Permitted Development in some respects. We confirm which authority applies to your property at the site visit. Most Farnham town builds are covered by Waverley Borough Council and standard Permitted Development.",
     showroomNote: "Farnham is our furthest regular location — approximately 40 minutes from our Lyne showroom. We include free site visits throughout GU9, GU10 and surrounding postcodes within our standard build area with no travel surcharge.",
     portfolioLinks: [
-      { label: 'Garden Music Studio', href: '/our-work/music-studio' },
+      { label: 'Garden Office with Storage — Farnham', href: '/our-work/garden-office-with-storage-farnham' },
     ],
     localFaqs: [
       {
@@ -433,8 +433,8 @@ export const towns = [
     aonbNote: '',
     showroomNote: '',
     portfolioLinks: [
-      { label: 'Golf Simulator Garden Room', href: '/our-work/golf-simulator-garden-room' },
-      { label: 'L-Shaped Garden Office', href: '/our-work/l-shaped-garden-office' },
+      { label: 'Golf Simulator Studio — Woking', href: '/our-work/golf-simulator-woking' },
+      { label: 'Garden Office — East Molesey', href: '/our-work/garden-office-east-molesey-max' },
     ],
     localFaqs: [
       {
@@ -462,7 +462,7 @@ export const towns = [
     aonbNote: "Claygate village conservation area covers parts of the historic village centre. Properties on the conservation area boundary may need attention to materials and design. Elmbridge Borough Council has clear guidance on appropriate materials — we're familiar with it and can confirm at the site visit whether it applies to your property.",
     showroomNote: '',
     portfolioLinks: [
-      { label: 'Bespoke Garden Office — East Molesey', href: '/our-work/bespoke-garden-office-in-east-molesey' },
+      { label: 'Bespoke Garden Office — East Molesey', href: '/our-work/garden-office-east-molesey-max' },
     ],
     localFaqs: [
       {
@@ -490,8 +490,8 @@ export const towns = [
     aonbNote: "The Surrey Hills AONB boundary runs close to Godalming and covers the GU8 postcode directly. Waverley Borough Council encourages sympathetic materials for AONB properties — natural cladding over metal. Our Western Red Cedar, Charred Spruce and Thermo Ayous options are ideal for this landscape and satisfy AONB design guidance.",
     showroomNote: '',
     portfolioLinks: [
-      { label: 'Garden Music Studio', href: '/our-work/music-studio' },
-      { label: 'Oak Garden Room', href: '/our-work/oak-garden-room' },
+      { label: 'Garden Room, Storage & Shelter', href: '/our-work/garden-entertainment-room-godalming' },
+      { label: 'Bespoke Garden Room — Weybridge', href: '/our-work/bespoke-garden-room-weybridge-fliss' },
     ],
     localFaqs: [
       {
@@ -519,7 +519,7 @@ export const towns = [
     aonbNote: '',
     showroomNote: '',
     portfolioLinks: [
-      { label: 'Bespoke Garden Office — East Molesey', href: '/our-work/bespoke-garden-office-in-east-molesey' },
+      { label: 'Bespoke Garden Office — East Molesey', href: '/our-work/garden-office-east-molesey-max' },
     ],
     localFaqs: [
       {

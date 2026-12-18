@@ -45,7 +45,7 @@ Rubber flooring, reinforced areas for heavier kit, mirrors placed with care, and
 
 ### 5. A golf simulator room with the right proportions
 
-This is one of those projects where bespoke really matters. A [golf simulator room](https://www.thegreenrooms.com/our-work/golf-simulator-garden-room) is not just about square footage. Ceiling height, swing clearance, screen position and equipment layout all need to be considered properly from day one.
+This is one of those projects where bespoke really matters. A [golf simulator room](https://www.thegreenrooms.com/our-work/golf-simulator-woking) is not just about square footage. Ceiling height, swing clearance, screen position and equipment layout all need to be considered properly from day one.
 
 Get it right and the room becomes a genuine lifestyle feature rather than an expensive compromise. Get it wrong and you are forever adjusting your stance to avoid clipping the ceiling. For specialist uses like this, there is no substitute for a design-led approach.
 

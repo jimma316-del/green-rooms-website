@@ -21,7 +21,7 @@ Year-round comfort is another non-negotiable. If a pod is going to become proper
 
 ### 1. The focused garden office
 
-This is the classic for good reason. A small pod makes an excellent [dedicated workspace](https://www.thegreenrooms.com/our-work/garden-office-pod), especially for hybrid working households where quiet has become a luxury. Even a compact design can comfortably fit a desk, ergonomic chair, shelving and a slim storage wall.
+This is the classic for good reason. A small pod makes an excellent [dedicated workspace](https://www.thegreenrooms.com/our-work/compact-garden-pod-caroline), especially for hybrid working households where quiet has become a luxury. Even a compact design can comfortably fit a desk, ergonomic chair, shelving and a slim storage wall.
 
 The trick is not to overfill it. Built-in joinery keeps cables, printers and paperwork out of sight, so the room still feels calm on video calls and genuinely pleasant to spend time in. If the pod sits close to the house, good acoustic performance becomes especially valuable. You want separation from the washing machine, not a front-row seat to it.
 

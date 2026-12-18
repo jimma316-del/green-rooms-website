@@ -69,7 +69,7 @@ SIPs are especially well suited to garden rooms that need to function like real 
 
 A [garden office](https://www.thegreenrooms.com/garden-rooms/garden-offices) is the obvious example. If you are spending hours on calls, concentrating on work and expecting a professional environment, insulation and comfort become non-negotiable.
 
-They also work beautifully for entertainment rooms, [home gyms](https://www.thegreenrooms.com/our-work/garden-gym-with-secret-storage) and hobby spaces. If you want to watch films, host friends, practise music or disappear into a golf simulator without freezing in February, the envelope of the building matters.
+They also work beautifully for entertainment rooms, [home gyms](https://www.thegreenrooms.com/our-work/garden-gym-with-hidden-storage) and hobby spaces. If you want to watch films, host friends, practise music or disappear into a golf simulator without freezing in February, the envelope of the building matters.
 
 For family use, SIPs help create flexibility. A room might start life as a workspace, become a teenage den, then evolve into a guest retreat or a quiet hideaway when the house feels full. That sort of adaptability is easier when the building is genuinely comfortable through the seasons.
 
