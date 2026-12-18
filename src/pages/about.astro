@@ -124,7 +124,7 @@ const personSchema = {
         <div style="display:inline-block; background:#e7f1e3; color:#257a21; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; padding:5px 14px; border-radius:50px; margin-bottom:16px;">The Team</div>
         <h2 style="font-size:clamp(1.5rem,3vw,2rem); font-weight:700; color:#2d3841; margin:0;">The People Who Build Your Garden Room</h2>
       </div>
-      <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:16px; margin-bottom:48px;">
+      <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:48px;">
         {team.map(member => (
           <div style="text-align:center; padding:24px 16px; background:#f8faf7; border-radius:16px; border:1px solid #ebeced;">
             {member.img
@@ -159,7 +159,7 @@ const personSchema = {
     /* Collapse the story section outer grid (identified by its 72px gap) */
     div[style*="gap:72px"] { grid-template-columns: 1fr !important; gap: 40px !important; }
     div[style*="grid-template-columns:repeat(3,1fr)"] { grid-template-columns: 1fr 1fr !important; }
-    div[style*="grid-template-columns:repeat(5,1fr)"] { grid-template-columns: repeat(3,1fr) !important; }
+    div[style*="grid-template-columns:repeat(4,1fr)"] { grid-template-columns: repeat(2,1fr) !important; }
   }
   @media (max-width: 600px) {
     div[style*="grid-template-columns:repeat(3,1fr)"] { grid-template-columns: 1fr 1fr !important; }
