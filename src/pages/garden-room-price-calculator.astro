@@ -283,46 +283,121 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
               </label>
             ))}
           </div>
+          <!-- Second door (hidden until added) -->
+          <div id="door2-wrap" style="display:none; margin-top:16px;">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;">
+              <span class="form-label" style="margin:0; font-size:13px;">Second door</span>
+              <button type="button" id="btn-remove-door2" class="remove-extra-btn">✕ Remove</button>
+            </div>
+            <div class="opt-list" id="door-group-2">
+              {[
+                { id:'alu_french',    label:'Aluminium French Doors',   desc:'1.5–2m wide',  img:IMG.door2,  price:2052 },
+                { id:'sliding_2p_sm', label:'2-Panel Sliding',          desc:'1.8–2.6m wide', img:IMG.door3,  price:2448 },
+                { id:'sliding_2p_lg', label:'2-Panel Sliding',          desc:'2.7–3m wide',   img:IMG.door4,  price:3852 },
+                { id:'sliding_4p',    label:'4-Panel Sliding',          desc:'3.6–4m wide',   img:IMG.door7,  price:4200 },
+                { id:'bifold_3p',     label:'3-Panel Bifold Doors',     desc:'2.4–3.6m wide', img:IMG.door5,  price:2802 },
+                { id:'bifold_5p',     label:'5-Panel Bifold Doors',     desc:'4.4–5m wide',   img:IMG.door9,  price:4350 },
+              ].map((d,i) => (
+                <label class={`opt-row ${i===0?'selected':''}`} data-img={d.img}>
+                  <input type="radio" name="door2" value={d.id} data-price={d.price} data-img={d.img} checked={i===0} class="sr-only" />
+                  <img src={d.img} alt={d.label} class="opt-thumb" />
+                  <div class="opt-text">
+                    <span class="opt-label">{d.label}</span>
+                    <span class="opt-desc">{d.desc}</span>
+                  </div>
+                  <span class="opt-price">£{d.price.toLocaleString()}</span>
+                </label>
+              ))}
+            </div>
+          </div>
+          <button type="button" id="btn-add-door" class="add-extra-btn">＋ Add another door</button>
         </div>
 
         <!-- ── STEP 8: Windows ── -->
         <div class="calc-step" data-step="8">
           <div class="step-header">
             <div class="step-badge">8 / 10</div>
-            <h2 class="step-title">What windows type would you like?</h2>
-            <p class="step-sub">You can add up to three additional windows alongside your door glazing.</p>
+            <h2 class="step-title">What windows would you like?</h2>
+            <p class="step-sub">Choose a window type alongside your door glazing. You can add up to three.</p>
           </div>
-          {[0,1,2].map(slot => (
-            <div style="margin-bottom:20px;">
-              <label class="form-label" style="margin-bottom:8px;">Window {slot + 1}</label>
-              <div class="win-opts" id={`win-group-${slot}`}>
-                {[
-                  { id:'none',            label:'No Window',                   img:'',       price:0    },
-                  { id:'slot_sm',         label:'Slot (1m × 0.5m)',            img:IMG.win1, price:678  },
-                  { id:'slot_lg',         label:'Slot (1.7m × 0.5m)',          img:IMG.win2, price:798  },
-                  { id:'desk',            label:'Desk (1m × 0.9m)',            img:IMG.win3, price:756  },
-                  { id:'double',          label:'Double (1.2m × 0.9m)',        img:IMG.win4, price:912  },
-                  { id:'tall_sm',         label:'Tall (0.5m × 1m)',            img:IMG.win5, price:678  },
-                  { id:'tall_lg',         label:'Tall (0.6m × 1.6m)',          img:IMG.win6, price:990  },
-                  { id:'full_height',     label:'Full-height fixed (1m × 2.1m)',img:IMG.win7,price:990  },
-                  { id:'full_height_top', label:'Full-height top opening (1m × 2.1m)',img:IMG.win8,price:1302},
-                ].map((w,i) => (
-                  <label class={`opt-row win-row ${i===0?'selected':''}`}
-                         data-img={w.img} data-slot={slot}>
-                    <input type="radio" name={`window${slot}`} value={w.id}
-                           data-price={w.price} data-img={w.img} data-slot={slot}
-                           checked={i===0} class="sr-only" />
-                    {w.img && <img src={w.img} alt={w.label} class="opt-thumb" />}
-                    {!w.img && <div class="opt-thumb-blank">—</div>}
-                    <div class="opt-text">
-                      <span class="opt-label">{w.label}</span>
-                    </div>
-                    <span class="opt-price">{w.price===0?'—':`£${w.price.toLocaleString()}`}</span>
-                  </label>
-                ))}
-              </div>
+          <!-- Slot 0: always visible -->
+          <div id="win-slot-0" style="margin-bottom:16px;">
+            <div class="win-opts" id="win-group-0">
+              {[
+                { id:'none',            label:'No Window',                            img:'',       price:0    },
+                { id:'slot_sm',         label:'Slot (1m × 0.5m)',                     img:IMG.win1, price:678  },
+                { id:'slot_lg',         label:'Slot (1.7m × 0.5m)',                   img:IMG.win2, price:798  },
+                { id:'desk',            label:'Desk (1m × 0.9m)',                     img:IMG.win3, price:756  },
+                { id:'double',          label:'Double (1.2m × 0.9m)',                 img:IMG.win4, price:912  },
+                { id:'tall_sm',         label:'Tall (0.5m × 1m)',                     img:IMG.win5, price:678  },
+                { id:'tall_lg',         label:'Tall (0.6m × 1.6m)',                   img:IMG.win6, price:990  },
+                { id:'full_height',     label:'Full-height fixed (1m × 2.1m)',        img:IMG.win7, price:990  },
+                { id:'full_height_top', label:'Full-height top opening (1m × 2.1m)', img:IMG.win8, price:1302 },
+              ].map((w,i) => (
+                <label class={`opt-row win-row ${i===0?'selected':''}`} data-img={w.img} data-slot={0}>
+                  <input type="radio" name="window0" value={w.id} data-price={w.price} data-img={w.img} data-slot={0} checked={i===0} class="sr-only" />
+                  {w.img ? <img src={w.img} alt={w.label} class="opt-thumb" /> : <div class="opt-thumb-blank">—</div>}
+                  <div class="opt-text"><span class="opt-label">{w.label}</span></div>
+                  <span class="opt-price">{w.price===0?'—':`£${w.price.toLocaleString()}`}</span>
+                </label>
+              ))}
             </div>
-          ))}
+          </div>
+          <!-- Slot 1: hidden until added -->
+          <div id="win-slot-1" style="display:none; margin-bottom:16px;">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;">
+              <span class="form-label" style="margin:0; font-size:13px;">Second window</span>
+              <button type="button" class="remove-extra-btn" data-win-slot="1">✕ Remove</button>
+            </div>
+            <div class="win-opts" id="win-group-1">
+              {[
+                { id:'none',            label:'No Window',                            img:'',       price:0    },
+                { id:'slot_sm',         label:'Slot (1m × 0.5m)',                     img:IMG.win1, price:678  },
+                { id:'slot_lg',         label:'Slot (1.7m × 0.5m)',                   img:IMG.win2, price:798  },
+                { id:'desk',            label:'Desk (1m × 0.9m)',                     img:IMG.win3, price:756  },
+                { id:'double',          label:'Double (1.2m × 0.9m)',                 img:IMG.win4, price:912  },
+                { id:'tall_sm',         label:'Tall (0.5m × 1m)',                     img:IMG.win5, price:678  },
+                { id:'tall_lg',         label:'Tall (0.6m × 1.6m)',                   img:IMG.win6, price:990  },
+                { id:'full_height',     label:'Full-height fixed (1m × 2.1m)',        img:IMG.win7, price:990  },
+                { id:'full_height_top', label:'Full-height top opening (1m × 2.1m)', img:IMG.win8, price:1302 },
+              ].map((w,i) => (
+                <label class={`opt-row win-row ${i===0?'selected':''}`} data-img={w.img} data-slot={1}>
+                  <input type="radio" name="window1" value={w.id} data-price={w.price} data-img={w.img} data-slot={1} checked={i===0} class="sr-only" />
+                  {w.img ? <img src={w.img} alt={w.label} class="opt-thumb" /> : <div class="opt-thumb-blank">—</div>}
+                  <div class="opt-text"><span class="opt-label">{w.label}</span></div>
+                  <span class="opt-price">{w.price===0?'—':`£${w.price.toLocaleString()}`}</span>
+                </label>
+              ))}
+            </div>
+          </div>
+          <!-- Slot 2: hidden until added -->
+          <div id="win-slot-2" style="display:none; margin-bottom:16px;">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;">
+              <span class="form-label" style="margin:0; font-size:13px;">Third window</span>
+              <button type="button" class="remove-extra-btn" data-win-slot="2">✕ Remove</button>
+            </div>
+            <div class="win-opts" id="win-group-2">
+              {[
+                { id:'none',            label:'No Window',                            img:'',       price:0    },
+                { id:'slot_sm',         label:'Slot (1m × 0.5m)',                     img:IMG.win1, price:678  },
+                { id:'slot_lg',         label:'Slot (1.7m × 0.5m)',                   img:IMG.win2, price:798  },
+                { id:'desk',            label:'Desk (1m × 0.9m)',                     img:IMG.win3, price:756  },
+                { id:'double',          label:'Double (1.2m × 0.9m)',                 img:IMG.win4, price:912  },
+                { id:'tall_sm',         label:'Tall (0.5m × 1m)',                     img:IMG.win5, price:678  },
+                { id:'tall_lg',         label:'Tall (0.6m × 1.6m)',                   img:IMG.win6, price:990  },
+                { id:'full_height',     label:'Full-height fixed (1m × 2.1m)',        img:IMG.win7, price:990  },
+                { id:'full_height_top', label:'Full-height top opening (1m × 2.1m)', img:IMG.win8, price:1302 },
+              ].map((w,i) => (
+                <label class={`opt-row win-row ${i===0?'selected':''}`} data-img={w.img} data-slot={2}>
+                  <input type="radio" name="window2" value={w.id} data-price={w.price} data-img={w.img} data-slot={2} checked={i===0} class="sr-only" />
+                  {w.img ? <img src={w.img} alt={w.label} class="opt-thumb" /> : <div class="opt-thumb-blank">—</div>}
+                  <div class="opt-text"><span class="opt-label">{w.label}</span></div>
+                  <span class="opt-price">{w.price===0?'—':`£${w.price.toLocaleString()}`}</span>
+                </label>
+              ))}
+            </div>
+          </div>
+          <button type="button" id="btn-add-win" class="add-extra-btn">＋ Add another window</button>
         </div>
 
         <!-- ── STEP 9: Electrics ── -->
@@ -526,7 +601,7 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
   .opt-row.selected { border-color:#34a02e !important; background:#f0faf0 !important; }
 
   /* Thumbnail in row */
-  .opt-thumb { width:64px; height:64px; border-radius:8px; object-fit:contain; flex-shrink:0; border:1px solid #ebeced; background:#f8f8f8; transition:transform .2s ease; will-change:transform; }
+  .opt-thumb { width:64px; height:64px; border-radius:8px; object-fit:cover; flex-shrink:0; border:1px solid #ebeced; background:#f8f8f8; transition:transform .2s ease; will-change:transform; }
   @media (hover:hover) { .opt-row:hover .opt-thumb { transform:scale(1.65); box-shadow:0 4px 12px rgba(0,0,0,.18); z-index:10; position:relative; } }
   @media (max-width:640px) { .opt-thumb { width:72px; height:72px; } }
   .opt-thumb-blank { width:64px; height:64px; border-radius:8px; flex-shrink:0; border:1px solid #ebeced; background:#f5f5f5; display:flex; align-items:center; justify-content:center; font-size:18px; color:#ccc; }
@@ -566,6 +641,19 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
   .win-row { padding:8px 12px; }
   .win-row .opt-thumb { width:64px; height:64px; }
   @media (max-width:640px) { .win-row .opt-thumb { width:72px; height:72px; } }
+
+  /* Add / remove extra buttons */
+  .add-extra-btn {
+    margin-top:12px; width:100%; padding:10px; border-radius:10px;
+    border:2px dashed #c8e6c5; background:transparent; color:#34a02e;
+    font-size:13px; font-weight:600; cursor:pointer; transition:all .15s;
+  }
+  .add-extra-btn:hover { background:#f0faf0; border-color:#34a02e; }
+  .remove-extra-btn {
+    font-size:12px; color:#aaa; background:none; border:none; cursor:pointer; padding:0;
+    transition:color .15s;
+  }
+  .remove-extra-btn:hover { color:#e53e3e; }
 
   /* Sliders / inputs */
   .area-strip { background:#e7f1e3; border-radius:10px; padding:12px 16px; display:flex; justify-content:space-between; align-items:center; margin-top:4px; font-size:13px; color:#444; }
@@ -640,6 +728,7 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
     canopy:false, side_canopy:false, storage:false, glass_corner:false, skylight:false,
     hasDecking:false, deckW:3.0, deckD:2.0,
     door:'alu_french',
+    door2:'none',
     wins:['none','none','none'] as string[],
     electricals:[] as string[],
     climate:'none',
@@ -666,7 +755,7 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
     const glassCorner=st.glass_corner?1450:0;
     const skylight=st.skylight?1400:0;
     const decking=st.hasDecking?225+360*st.deckW*st.deckD:0;
-    const door=DOOR_P[st.door]??0;
+    const door=(DOOR_P[st.door]??0)+(st.door2!=='none'?(DOOR_P[st.door2]??0):0);
     const windows=st.wins.reduce((s,w)=>s+(WIN_P[w]??0),0);
     const electrical=st.electricals.reduce((s,e)=>s+(ELEC_P[e]??0),0);
     const climate=CLIMATE_P[st.climate]??0;
@@ -795,6 +884,7 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
   bindRadio('roof-group',r=>{ st.roofType=r.value; swapPreview('main-preview',r.dataset.img??''); });
   bindRadio('cladding-group',r=>{ st.claddingMaterial=r.value; swapPreview('main-preview',r.dataset.img??''); });
   bindRadio('door-group',r=>{ st.door=r.value; swapPreview('main-preview',r.dataset.img??''); });
+  bindRadio('door-group-2',r=>{ st.door2=r.value; swapPreview('main-preview',r.dataset.img??''); });
   bindRadio('climate-group',r=>{ st.climate=r.value; swapPreview('main-preview',r.dataset.img??''); });
 
   // Walls (card radios)
@@ -856,6 +946,43 @@ const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors
       });
     });
   }
+
+  // Add / remove window slots
+  let winSlotsVisible=1;
+  document.getElementById('btn-add-win')!.addEventListener('click',()=>{
+    if(winSlotsVisible>=3) return;
+    winSlotsVisible++;
+    document.getElementById(`win-slot-${winSlotsVisible-1}`)!.style.display='block';
+    if(winSlotsVisible>=3) (document.getElementById('btn-add-win') as HTMLButtonElement).style.display='none';
+  });
+  document.querySelectorAll<HTMLButtonElement>('.remove-extra-btn[data-win-slot]').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const slot=parseInt(btn.dataset.winSlot??'1');
+      document.getElementById(`win-slot-${slot}`)!.style.display='none';
+      st.wins[slot]='none';
+      winSlotsVisible=Math.min(winSlotsVisible-1,slot);
+      (document.getElementById('btn-add-win') as HTMLButtonElement).style.display='block';
+      // reset the radio in that slot
+      const none=document.querySelector<HTMLInputElement>(`input[name="window${slot}"][value="none"]`);
+      if(none){ none.checked=true; document.querySelectorAll(`#win-group-${slot} .win-row`).forEach(r=>r.classList.remove('selected')); none.closest('.win-row')?.classList.add('selected'); }
+      renderPrice();
+    });
+  });
+
+  // Add / remove second door
+  document.getElementById('btn-add-door')!.addEventListener('click',()=>{
+    document.getElementById('door2-wrap')!.style.display='block';
+    (document.getElementById('btn-add-door') as HTMLButtonElement).style.display='none';
+    // default to first option in door2 group
+    const first=document.querySelector<HTMLInputElement>('input[name="door2"]');
+    if(first){ st.door2=first.value; renderPrice(); }
+  });
+  document.getElementById('btn-remove-door2')!.addEventListener('click',()=>{
+    document.getElementById('door2-wrap')!.style.display='none';
+    (document.getElementById('btn-add-door') as HTMLButtonElement).style.display='block';
+    st.door2='none';
+    renderPrice();
+  });
 
   // Electrical
   document.querySelectorAll<HTMLInputElement>('input[name="elec"]').forEach(cb=>{
