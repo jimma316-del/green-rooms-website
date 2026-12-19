@@ -29,7 +29,7 @@ That storage point matters more than many people expect. Clubs, balls, training 
 
 A simulator room has to perform in February as well as July. If the space is too cold, too hot or prone to condensation, it will not get used nearly as often as you imagined. That is why the building specification matters just as much as the simulator itself.
 
-High-performance insulated construction helps maintain a consistent indoor temperature, improves acoustic comfort and makes the room feel solid and settled. [SIPs structures](https://www.thegreenrooms.com/news/how-sips-have-revolutionised-the-construction-industry-in-the-uk) are particularly well suited to this kind of use because they create a strong, efficient envelope with excellent thermal performance. In plain English, the room warms up quickly, stays comfortable longer and feels far more like part of the home than a typical outbuilding.
+High-performance insulated construction helps maintain a consistent indoor temperature, improves acoustic comfort and makes the room feel solid and settled. [SIPs structures](https://www.thegreenrooms.com/news/what-is-sips-construction/) are particularly well suited to this kind of use because they create a strong, efficient envelope with excellent thermal performance. In plain English, the room warms up quickly, stays comfortable longer and feels far more like part of the home than a typical outbuilding.
 
 Climate control takes that a step further. If you plan to use the room regularly, especially for longer sessions or evening entertainment, heating and cooling should be part of the conversation from the start. Electronics also tend to appreciate stable conditions. It is one of those details that sounds secondary until you imagine trying to practise in a stuffy room in August or a freezing one in January.
 
@@ -53,7 +53,7 @@ Inside, clear zoning helps. The hitting area needs proper space and safety margi
 
 ## More than a hobby room
 
-A well-designed simulator space can do more than one job, which makes it a particularly [attractive investment](https://www.thegreenrooms.com/news/the-benefits-of-your-own-golf-simulator-garden-room-in-surrey). With the right specification, it can double as an entertainment room, a media space or a private retreat away from the usual household bustle. That flexibility is useful if you want the room to earn its keep beyond golf.
+A well-designed simulator space can do more than one job, which makes it a particularly [attractive investment](https://www.thegreenrooms.com/news/golf-simulator-garden-room-ideas/). With the right specification, it can double as an entertainment room, a media space or a private retreat away from the usual household bustle. That flexibility is useful if you want the room to earn its keep beyond golf.
 
 This is often the real difference between a premium garden room and a basic garden structure. It is not just about [square footage](https://www.thegreenrooms.com/planning). It is about creating a place that feels purposeful, comfortable and good-looking enough to use every day. A room that supports your hobby is great. A room that also enhances how you relax and entertain is even better.
 

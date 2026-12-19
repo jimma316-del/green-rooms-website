@@ -13,9 +13,9 @@ A well-insulated garden room should feel like a natural extension of your home, 
 
 The easiest time to insulate a garden room properly is during the design and build stage. Retrofitting can be done, but it is usually more disruptive and often means compromising on internal space, finishes or ceiling height.
 
-This is why build method matters. A basic timber frame can be insulated well, but it relies heavily on the quality of installation and the detail around gaps, joints and moisture control. Structural insulated panels, often [known as SIPs](https://www.thegreenrooms.com/news/how-sips-have-revolutionised-the-construction-industry-in-the-uk), take a more integrated approach because the insulation forms part of the structure itself. That generally gives you stronger thermal performance with slimmer wall profiles, which is handy when you want the room to feel generous without eating up garden space.
+This is why build method matters. A basic timber frame can be insulated well, but it relies heavily on the quality of installation and the detail around gaps, joints and moisture control. Structural insulated panels, often [known as SIPs](https://www.thegreenrooms.com/news/what-is-sips-construction/), take a more integrated approach because the insulation forms part of the structure itself. That generally gives you stronger thermal performance with slimmer wall profiles, which is handy when you want the room to feel generous without eating up garden space.
 
-If your garden room is being used as an office, gym, cinema room or [golf simulator space](https://www.thegreenrooms.com/news/the-benefits-of-your-own-golf-simulator-garden-room-in-surrey), proper insulation is not really a luxury feature. It is what makes the room practical. Nobody wants to work in a room that swings from freezing at breakfast to stuffy by mid-afternoon.
+If your garden room is being used as an office, gym, cinema room or [golf simulator space](https://www.thegreenrooms.com/news/golf-simulator-garden-room-ideas/), proper insulation is not really a luxury feature. It is what makes the room practical. Nobody wants to work in a room that swings from freezing at breakfast to stuffy by mid-afternoon.
 
 ## Start with the floor
 

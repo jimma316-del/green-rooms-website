@@ -39,7 +39,7 @@ If you have the footprint, integrated storage is worth considering from the star
 
 A room that looks impressive in photos but is too cold in January or stuffy in August will not earn its keep. Comfort is the difference between a room you use occasionally and one you use constantly.
 
-Insulation should be high on the list. [Structural insulated panels](https://www.thegreenrooms.com/news/how-sips-have-revolutionised-the-construction-industry-in-the-uk), or SIPs, are particularly effective for creating a building that holds warmth well and feels solid underfoot and overhead. That means less reliance on blasting heaters before guests arrive and a more consistent temperature through the evening.
+Insulation should be high on the list. [Structural insulated panels](https://www.thegreenrooms.com/news/what-is-sips-construction/), or SIPs, are particularly effective for creating a building that holds warmth well and feels solid underfoot and overhead. That means less reliance on blasting heaters before guests arrive and a more consistent temperature through the evening.
 
 Glazing is another area where quality pays off. Large panes of glass bring in light and create a lovely connection to the garden, but the specification matters. You want doors and windows that look elegant while helping the room stay comfortable. Depending on orientation, too much glass can create glare or overheating, while too little can make the space feel shut off. It depends on your garden, privacy levels and how the sun moves across the plot.
 

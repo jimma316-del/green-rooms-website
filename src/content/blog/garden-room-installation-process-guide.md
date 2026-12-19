@@ -61,7 +61,7 @@ Storage is another quiet hero. Built-in solutions keep the room feeling calm and
 
 ## How long does installation take?
 
-This is usually the [first practical question](https://www.thegreenrooms.com/build-process) after price. The answer depends on size, complexity and specification, but the on-site installation phase is often measured in days or a few weeks rather than months. Bespoke projects naturally take longer than standard models, and groundwork can add time if the site is awkward.
+This is usually the [first practical question](https://www.thegreenrooms.com/your-build/build-process/) after price. The answer depends on size, complexity and specification, but the on-site installation phase is often measured in days or a few weeks rather than months. Bespoke projects naturally take longer than standard models, and groundwork can add time if the site is awkward.
 
 The bigger timeline is the full project journey, including design, approvals if needed, manufacturing and scheduling. That is why it helps to think in two phases: pre-construction planning and on-site installation. The build itself can be surprisingly efficient, but good projects are not rushed through the front end.
 

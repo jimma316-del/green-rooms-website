@@ -39,7 +39,7 @@ The best schemes usually feel simple. A generous main room, a clearly defined st
 
 A premium garden room should never feel like a dressed-up shed. If you are investing in one, the construction quality matters just as much as the floorplan.
 
-Insulation is a good example. If the room is going to be used through winter and summer alike, the structure needs to support that. High-performance [build systems such as SIPs](https://www.thegreenrooms.com/news/how-sips-have-revolutionised-the-construction-industry-in-the-uk) help maintain a comfortable internal temperature and make the room feel like a genuine extension of your home life rather than a fair-weather extra. Add proper glazing and climate control, and the building becomes somewhere you can rely on, not just somewhere you occasionally retreat to when the house gets noisy.
+Insulation is a good example. If the room is going to be used through winter and summer alike, the structure needs to support that. High-performance [build systems such as SIPs](https://www.thegreenrooms.com/news/what-is-sips-construction/) help maintain a comfortable internal temperature and make the room feel like a genuine extension of your home life rather than a fair-weather extra. Add proper glazing and climate control, and the building becomes somewhere you can rely on, not just somewhere you occasionally retreat to when the house gets noisy.
 
 Materials make a difference too. Premium cladding, quality doors and windows, and carefully chosen interior finishes all shape how the space feels. They also affect longevity. A storage-integrated building still has to stand up to daily use, changing weather and the general wear that comes with storing practical items. Attractive design is important, but so is durability.
 

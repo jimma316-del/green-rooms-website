@@ -85,7 +85,7 @@ Start with the problem you are trying to solve, not the Pinterest board. It is e
 
 The next question is whether you want a room with one clear job or something more flexible. Single-use rooms can feel sharper and more indulgent. Multi-use rooms tend to offer better long-term value, especially if your family life or work pattern may change.
 
-Budget matters too, but so does how you compare options. A lower starting price can look attractive until you realise insulation, heating, upgraded glazing or internal finishes are not included. Premium construction, including [SIPs structures](https://www.thegreenrooms.com/news/how-sips-have-revolutionised-the-construction-industry-in-the-uk) and proper climate performance, usually pays back in comfort and usability rather than just appearance.
+Budget matters too, but so does how you compare options. A lower starting price can look attractive until you realise insulation, heating, upgraded glazing or internal finishes are not included. Premium construction, including [SIPs structures](https://www.thegreenrooms.com/news/what-is-sips-construction/) and proper climate performance, usually pays back in comfort and usability rather than just appearance.
 
 Finally, think about the full experience, not just the finished building. Design guidance, planning support, installation quality and confidence in the process all count. For many homeowners, that reassurance is part of the product.
 
