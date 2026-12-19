@@ -55,13 +55,34 @@ const IMG = {
 };
 
 const steps = ['Size','Structure','Cladding','Walls','Features','Decking','Doors','Windows','Electrics','Climate'];
+
+const productSchema = {
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Garden Room Price Calculator",
+  "description": "Get an instant guide price for your bespoke garden room. Configure size, roof, cladding, doors, windows and extras.",
+  "image": "https://www.thegreenrooms.com/images/classic%20GR%20front%20on%20thermo%20ayous%20cladding.webp",
+  "brand": { "@type": "Brand", "name": "The Green Rooms" },
+  "url": "https://www.thegreenrooms.com/garden-room-price-calculator",
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "GBP",
+    "lowPrice": "12750",
+    "highPrice": "60000",
+    "offerCount": "50",
+    "availability": "https://schema.org/InStock",
+    "seller": { "@type": "Organization", "name": "The Green Rooms" }
+  }
+};
 ---
 
 <Layout
-  title="Garden Room Price Calculator | Instant Guide Price | The Green Rooms Surrey"
+  title="Garden Room Price Calculator | The Green Rooms Surrey"
   description="Get an instant guide price for your bespoke garden room. Configure size, roof, cladding, doors, windows and extras — real pricing based on your location and spec."
   canonical="/garden-room-price-calculator"
 >
+
+  <script type="application/ld+json" set:html={JSON.stringify(productSchema)} />
 
   <div style="background:#2d3841; padding:52px 24px 0;">
     <div style="max-width:1100px; margin:0 auto;">
