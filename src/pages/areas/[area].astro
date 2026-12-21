@@ -184,7 +184,7 @@ const nameToSlug: Record<string, string> = {
             {nearby.map(n => {
               const slug = nameToSlug[n];
               return slug
-                ? <a href={`/areas/${slug}`} style="background:#e7f1e3; color:#257a21; font-size:12px; font-weight:600; padding:5px 12px; border-radius:50px; text-decoration:none;">{n}</a>
+                ? <a href={`/areas/${slug}/`} style="background:#e7f1e3; color:#257a21; font-size:12px; font-weight:600; padding:5px 12px; border-radius:50px; text-decoration:none;">{n}</a>
                 : <span style="background:#e7f1e3; color:#257a21; font-size:12px; font-weight:600; padding:5px 12px; border-radius:50px;">{n}</span>;
             })}
           </div>

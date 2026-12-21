@@ -114,6 +114,18 @@ const breadcrumbSchema = breadcrumbItems && breadcrumbItems.length > 1 ? {
 const rawCanonical = canonical ?? Astro.url.pathname;
 const normalizedCanonical = rawCanonical === '/' ? rawCanonical : (rawCanonical.endsWith('/') ? rawCanonical : rawCanonical + '/');
 const canonicalUrl = `${siteUrl}${normalizedCanonical}`;
+
+const webPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": title,
+  "description": description,
+  "url": canonicalUrl,
+  "inLanguage": "en-GB",
+  "isPartOf": { "@type": "WebSite", "url": siteUrl, "name": "The Green Rooms" },
+  "publisher": { "@type": "Organization", "name": "The Green Rooms", "url": siteUrl },
+  "dateModified": new Date().toISOString().split('T')[0],
+};
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -131,6 +143,7 @@ const canonicalUrl = `${siteUrl}${normalizedCanonical}`;
   <meta property="og:url" content={canonicalUrl} />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="The Green Rooms" />
+  <meta property="article:modified_time" content={new Date().toISOString()} />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -161,9 +174,10 @@ const canonicalUrl = `${siteUrl}${normalizedCanonical}`;
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" /></noscript>
 
-  <!-- Structured data — LocalBusiness and WebSite fire on every page -->
+  <!-- Structured data — fires on every page -->
   <script type="application/ld+json" set:html={JSON.stringify(localBusinessSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(webSiteSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(webPageSchema)} />
   {breadcrumbSchema && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
 
   <!-- Google Analytics -->

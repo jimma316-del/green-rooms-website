@@ -9,6 +9,9 @@ export default defineConfig({
     sitemap({
       filter: (page) => !page.includes('/privacy-policy') && !page.includes('/terms-conditions'),
       changefreq: 'weekly',
+      serialize(item) {
+        return { ...item, lastmod: new Date() };
+      },
     }),
   ],
   vite: {
