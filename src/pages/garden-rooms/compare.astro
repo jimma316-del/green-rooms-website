@@ -1,5 +1,16 @@
 ---
 import InfoLayout from '../../layouts/InfoLayout.astro';
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How do I compare garden room companies?", "acceptedAnswer": { "@type": "Answer", "text": "Compare on four things: construction method (SIPs vs timber frame), what's included (electrics, foundations, flooring, plastering — many quotes exclude these), cladding quality (ask specifically what timber or material they use), and guarantee length. A quote that looks lower often excludes items that add £3,000–£8,000 to the final price." } },
+    { "@type": "Question", "name": "Why is there such a big price difference between garden room companies?", "acceptedAnswer": { "@type": "Answer", "text": "Three main reasons: build method (SIPs costs more than basic timber frame but performs significantly better), what's included in the quote (some companies exclude electrics, flooring, groundwork and VAT), and cladding material (thermally modified hardwood costs more than untreated softwood, lasts far longer and requires minimal maintenance). The cheapest quote is rarely cheapest once you've matched the specification." } },
+    { "@type": "Question", "name": "Is SIPs construction worth paying more for?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for year-round use. SIPs panels provide continuous insulation with no cold bridges, meaning the room holds temperature better and costs less to heat. They're also structurally stronger and more dimensionally stable than stud-frame buildings. For seasonal use, the extra cost may not be justified — but for a home office, gym or entertainment room you use daily, the performance difference is significant." } },
+    { "@type": "Question", "name": "What should a garden room quote include?", "acceptedAnswer": { "@type": "Answer", "text": "A complete quote should include: ground screw or concrete foundations, SIPs or frame structure, insulation, cladding (all four sides), roof membrane, guttering, aluminium doors and windows, internal plastering, flooring, full electrical installation with consumer unit and electrical certificate, and site clearance. At The Green Rooms, all of these are included in every quote — no extras added later." } }
+  ]
+};
 ---
 <InfoLayout
   title="Garden Room Comparison | How The Green Rooms Compares | Surrey"
@@ -11,6 +22,8 @@ import InfoLayout from '../../layouts/InfoLayout.astro';
   heroAlt="The Green Rooms garden room 5 metre bifold doors, Surrey"
   breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Garden Rooms', href: '/garden-rooms/garden-rooms' }, { label: 'How We Compare' }]}
 >
+
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 
   <section style="background:#fff; padding:72px 0;">
     <div style="max-width:1060px; margin:0 auto; padding:0 24px;">

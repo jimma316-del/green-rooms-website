@@ -1,5 +1,16 @@
 ---
 import InfoLayout from '../../layouts/InfoLayout.astro';
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Does a garden room add value to your property?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — a well-built, fully insulated garden room typically adds 5–15% to a property's value. Estate agents in Surrey and the South East consistently report that quality garden offices and rooms appeal strongly to buyers and can be a deciding factor in a sale. The key is build quality: a premium SIPs build adds more value than a cheap timber shed dressed up with bi-fold doors." } },
+    { "@type": "Question", "name": "How much value does a garden room add in Surrey?", "acceptedAnswer": { "@type": "Answer", "text": "In Surrey, where property values are higher, the absolute uplift from a quality garden room can be significant. A £20,000 garden room adding 5% to a £600,000 property is a £30,000 improvement. The uplift varies by size, specification and how well the room suits the property — a bespoke build that complements the house and garden tends to add more than a standard structure." } },
+    { "@type": "Question", "name": "Do buyers value garden offices?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, particularly since the shift to hybrid working. A proper, insulated, year-round garden office is now one of the most sought-after features for buyers in commuter areas like Surrey. Rightmove and Zoopla data consistently show 'home office' and 'garden office' as top search filters for buyers in the KT, GU and RH postcodes." } },
+    { "@type": "Question", "name": "Does a garden room need to be insured separately?", "acceptedAnswer": { "@type": "Answer", "text": "Most home insurance policies cover garden rooms and outbuildings up to a specified limit — commonly £10,000–£15,000. A premium garden room worth £20,000–£50,000 may exceed standard cover, so it's worth contacting your insurer before the build to confirm coverage and any conditions around electrics or permanent structures." } }
+  ]
+};
 ---
 <InfoLayout
   title="Does a Garden Room Add Value? | The Green Rooms Surrey"
@@ -11,6 +22,8 @@ import InfoLayout from '../../layouts/InfoLayout.astro';
   heroAlt="Garden room at the end of the garden adding value to a Surrey home"
   breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Garden Rooms', href: '/garden-rooms/garden-rooms' }, { label: 'Does a Garden Room Add Value?' }]}
 >
+
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 
   <section style="background:#fff; padding:72px 0;">
     <div style="max-width:860px; margin:0 auto; padding:0 24px;">
