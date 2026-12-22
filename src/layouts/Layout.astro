@@ -191,6 +191,20 @@ const webPageSchema = {
 
   <!-- HubSpot -->
   <script type="text/javascript" id="hs-script-loader" async defer src="//js-eu1.hs-scripts.com/143796162.js" is:inline></script>
+
+  <!-- Netlify Identity — redirects editors to /admin/ after login -->
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script is:inline>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on('init', function(user) {
+        if (!user) {
+          window.netlifyIdentity.on('login', function() {
+            document.location.href = '/admin/';
+          });
+        }
+      });
+    }
+  </script>
 </head>
 <body>
   <Header />

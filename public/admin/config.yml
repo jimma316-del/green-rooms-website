@@ -1,0 +1,86 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Editorial workflow: Draft → In Review → Ready → Published
+publish_mode: editorial_workflow
+
+# Where uploaded images are saved in the repo, and how they're referenced in content
+media_folder: "public/images"
+public_folder: "/images"
+
+# Site URL for previews
+site_url: https://www.thegreenrooms.com
+
+collections:
+  - name: "blog"
+    label: "Blog Posts"
+    label_singular: "Blog Post"
+    folder: "src/content/blog"
+    create: true
+    delete: true
+    # Filename is set from the slug field, keeping filenames and URLs in sync
+    slug: "{{fields.slug}}"
+    # Sort newest first in the sidebar
+    summary: "{{title}} — {{date}}"
+    sortable_fields: ["date", "title"]
+    view_groups:
+      - label: "Year"
+        field: date
+        pattern: "\\d{4}"
+
+    fields:
+      - label: "Title"
+        name: "title"
+        widget: "string"
+        hint: "The headline shown on the page and in search results."
+
+      - label: "URL Slug"
+        name: "slug"
+        widget: "string"
+        hint: "The page URL — e.g. how-much-does-a-garden-room-cost. Use lowercase letters, numbers and hyphens only. Do not change this after the post is published."
+        pattern:
+          - "^[a-z0-9-]+$"
+          - "Lowercase letters, numbers and hyphens only"
+
+      - label: "Date"
+        name: "date"
+        widget: "datetime"
+        format: "YYYY-MM-DD"
+        date_format: "DD MMMM YYYY"
+        time_format: false
+        hint: "Publication date shown on the post."
+
+      - label: "Excerpt / Meta Description"
+        name: "excerpt"
+        widget: "text"
+        hint: "1–2 sentences. This appears on the blog index, in search results (keep under 155 characters for best results) and when the page is shared on social media."
+
+      - label: "Featured Image"
+        name: "image"
+        widget: "image"
+        required: false
+        hint: "Optional. Upload an image to appear at the top of the post. Leave blank to use the default blog header."
+        media_library:
+          config:
+            multiple: false
+
+      - label: "Image Alt Text"
+        name: "imageAlt"
+        widget: "string"
+        required: false
+        hint: "Describe the image in plain English — used by screen readers and search engines. Required if you upload a featured image."
+
+      - label: "Body"
+        name: "body"
+        widget: "markdown"
+        hint: "The main content of the post. Use the toolbar to add headings, bold, links and images."
+        buttons:
+          - bold
+          - italic
+          - link
+          - heading-two
+          - heading-three
+          - quote
+          - bulleted-list
+          - numbered-list
